@@ -19,7 +19,8 @@ from django.urls import path
 from . import views
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', views.signup),
+    path('', views.home),
+    path('signup/', views.signup),
     path('login/', views.loginn),
     path('todo/', views.todo),
     path('edit_todo/<int:srno>', views.edit_todo,name='edit_todo'),
