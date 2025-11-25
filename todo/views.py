@@ -67,3 +67,7 @@ def delete_todo(request,srno):
     todo_item=models.TODOO.objects.get(srno=srno)
     todo_item.delete()
     return redirect('/todo')
+
+def signout(request):
+    logout(request)
+    return redirect('/login')
